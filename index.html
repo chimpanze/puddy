@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PUDDY-DOS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="crt">
+    <div id="screen">
+      <pre id="output" aria-live="polite"></pre>
+      <div id="prompt-line" class="hidden">
+        <span id="prompt">C:\&gt;</span><span id="input" contenteditable="true" spellcheck="false"></span><span id="cursor">_</span>
+      </div>
+    </div>
+    <div id="scanlines"></div>
+    <div id="vignette"></div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
